@@ -1,0 +1,30 @@
+# Derived and individual-level data must not be redistributed.
+# Regenerate from the public portals as described in DATA_SOURCES.md.
+
+# Individual-level TCGA tables (re-distribution restricted by the GDC terms)
+tcga_luad_scored.csv
+tcga_luad_analysis.csv
+tcga_normal_ms4a1.csv
+quantiseq_fractions.csv
+table_immune_assoc.csv
+tcga_tumor_tpm_linear.tsv
+gdc_clinical.json
+
+# Local input caches created by the scripts when MT_* variables are unset
+Code/_data/
+Code/_raw/
+Code/_geo/
+
+# Large raw figures and archives
+*.zip
+*.tif
+*.tiff
+!Figures/Figure*.tif
+
+# Build artifacts and previews
+__pycache__/
+*.pyc
+_preview*.png
+~$*.docx
+.DS_Store
+Thumbs.db

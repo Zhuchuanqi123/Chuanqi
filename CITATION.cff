@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite both the archived release and the manuscript."
+title: "Analysis code for MS4A1 expression, B-cell infiltration and prognosis in lung adenocarcinoma"
+abstract: >-
+  Reproducible analysis code for multivariable Cox models, quanTIseq immune
+  deconvolution, partial and centered log-ratio correlation analysis,
+  Benjamini-Hochberg FDR control, fixed- and random-effect meta-analysis,
+  incremental discrimination statistics, and the generation of all figures and
+  submission documents for a study of MS4A1 in TCGA-LUAD and two GEO cohorts.
+type: software
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "REPOSITORY_URL_PLACEHOLDER"
+doi: "DOI_PLACEHOLDER"
+url: "DOI_PLACEHOLDER"
+keywords:
+  - lung adenocarcinoma
+  - MS4A1
+  - CD20
+  - B-cell infiltration
+  - tertiary lymphoid structures
+  - tumor microenvironment
+  - prognostic biomarker
+  - external validation
+  - reproducibility
+authors:
+  - family-names: Han
+    given-names: Fangduo
+    affiliation: "Department of Respiratory Medicine, Mindong Hospital of Ningde City, Ningde, Fujian, China"
+  - family-names: Wu
+    given-names: Rangzhi
+    affiliation: "Department of Respiratory Medicine, Mindong Hospital of Ningde City, Ningde, Fujian, China; North Sichuan Medical College, Nanchong, Sichuan, China"
+  - family-names: Han
+    given-names: Qin
+    affiliation: "Department of Respiratory Medicine, Xiapu County Hospital, Ningde, Fujian, China"
+  - family-names: Hu
+    given-names: Shuizhu
+    affiliation: "Department of Respiratory Medicine, Mindong Hospital of Ningde City, Ningde, Fujian, China"
+  - family-names: Wang
+    given-names: Jinhua
+    affiliation: "Department of Respiratory Medicine, Mindong Hospital of Ningde City, Ningde, Fujian, China"
+  - family-names: Xiao
+    given-names: Jianhong
+    affiliation: "Department of Respiratory Medicine, Mindong Hospital of Ningde City, Ningde, Fujian, China"
+    orcid: "https://orcid.org/0009-0000-8633-2767"
+  - family-names: Zhu
+    given-names: Chuanqi
+    affiliation: "Department of Respiratory Medicine, Mindong Hospital of Ningde City, Ningde, Fujian, China"
+    orcid: "https://orcid.org/0000-0003-1104-5522"
+    email: zhuchuanqi@fjmu.edu.cn
+references:
+  - type: article
+    title: "MS4A1 Expression Reflects B-Cell Infiltration and Is Associated with Favorable Prognosis Independently of Clinicopathological Factors in Lung Adenocarcinoma"
+    year: 2026
+    notes: "Manuscript submitted to Frontiers in Immunology (Cancer Immunity and Immunotherapy)"
