@@ -1,10 +1,10 @@
 # 仓库发布与 DOI 回填操作说明
 
-本文件不属于投稿材料，仅供作者完成 GitHub 推送与 Zenodo 归档。
+本文件不属于投稿材料，仅供作者`完成 GitHub 推送与 Zenodo 归档。`
 
-## 一、当前状态
+## `一、当前状态`
 
-`Code/` 已是可发布的 git 仓库，包含 1 次提交（`v1.0.0`），全部路径已改为相对路径，
+`Code/` 已是可发布的 git 仓库，包含 1 次提交（`v1.0.0`），全部路径已改为相对路径，  
 输入数据通过环境变量指定，代码仓内不含个体级 TCGA/GEO 数据。
 
 - 仓库内容：13 个文件（源码、README、DATA_SOURCES、requirements、CITATION、LICENSE）
@@ -45,7 +45,7 @@ git ls-files | grep -E "\.csv$"   # 应只出现 outputs/Table3_qvalues.csv
 
 ## 四、回填 DOI 到全部文件
 
-把 DOI 填入环境变量后重跑两个构建脚本，Data Availability Statement、Cover letter
+把 DOI 填入环境变量后重跑两个构建脚本，Data Availability Statement、Cover letter  
 与投稿清单会同步更新，不会残留占位符：
 
 ```bash
