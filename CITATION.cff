@@ -11,9 +11,9 @@ type: software
 version: "1.0.0"
 date-released: "2026-12-13"
 license: MIT
-repository-code: "REPOSITORY_URL_PLACEHOLDER"
-doi: "DOI_PLACEHOLDER"
-url: "DOI_PLACEHOLDER"
+repository-code: "https://github.com/Zhuchuanqi123/Chuanqi"
+doi: "10.5281/zenodo.25421036"
+url: "https://doi.org/10.5281/zenodo.25421036"
 keywords:
   - lung adenocarcinoma
   - MS4A1
